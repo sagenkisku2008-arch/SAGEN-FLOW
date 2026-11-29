@@ -1,0 +1,6 @@
+{
+  "name": "Sagen AI Video",
+  "description": "Create Your Imagination — Open-source AI text-to-video and image-to-video studio powered by a Python FastAPI and FFmpeg backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
